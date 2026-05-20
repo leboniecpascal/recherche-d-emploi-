@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__2611768b-8d93-46fa-a44b-ad01061d0070__label_thread",
+      "Bash(git --version)"
+    ]
+  }
+}

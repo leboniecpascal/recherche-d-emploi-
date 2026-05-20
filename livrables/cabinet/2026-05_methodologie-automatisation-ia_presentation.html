@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Méthodologie — Automatisation & IA</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap');
+
+  :root {
+    --bg: #04040f;
+    --bg2: #080818;
+    --cyan: #00f5ff;
+    --purple: #9b59ff;
+    --pink: #ff2d78;
+    --text: #c8d6e5;
+    --dim: #4a5568;
+    --card: rgba(0, 245, 255, 0.04);
+    --border: rgba(0, 245, 255, 0.15);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+  }
+
+  /* Grid background */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(0,245,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,245,255,0.03) 1px, transparent 1px);
+    background-size: 50px 50px;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 48px;
+    background: rgba(4,4,15,0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    z-index: 100;
+  }
+
+  nav .logo {
+    font-family: 'Orbitron', monospace;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--cyan);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+  }
+
+  nav .nav-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+  }
+
+  nav .nav-links a {
+    color: var(--dim);
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+
+  nav .nav-links a:hover { color: var(--cyan); }
+
+  /* ── HERO ── */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 48px 80px;
+    overflow: hidden;
+    z-index: 1;
+  }
+
+  .hero-glow {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(0,245,255,0.08) 0%, transparent 70%);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+  }
+
+  .hero-tag {
+    font-family: 'Orbitron', monospace;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: var(--cyan);
+    text-transform: uppercase;
+    margin-bottom: 24px;
+    opacity: 0.8;
+  }
+
+  .hero h1 {
+    font-family: 'Orbitron', monospace;
+    font-size: clamp(28px, 5vw, 58px);
+    font-weight: 900;
+    line-height: 1.15;
+    background: linear-gradient(135deg, #fff 0%, var(--cyan) 50%, var(--purple) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 24px;
+    max-width: 900px;
+  }
+
+  .hero p {
+    font-size: 18px;
+    color: var(--dim);
+    max-width: 600px;
+    margin-bottom: 48px;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+  }
+
+  .hero-phases {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .phase-pill {
+    padding: 8px 20px;
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    font-family: 'Orbitron', monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--cyan);
+    background: var(--card);
+    text-transform: uppercase;
+  }
+
+  /* ── SECTIONS ── */
+  section {
+    position: relative;
+    z-index: 1;
+    padding: 100px 48px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-number {
+    font-family: 'Orbitron', monospace;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: var(--cyan);
+    opacity: 0.5;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+  }
+
+  .section-title {
+    font-family: 'Orbitron', monospace;
+    font-size: clamp(22px, 3vw, 34px);
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+  }
+
+  .section-title span {
+    color: var(--cyan);
+  }
+
+  .section-sub {
+    font-size: 16px;
+    color: var(--dim);
+    margin-bottom: 48px;
+    font-weight: 300;
+  }
+
+  /* ── CARDS ── */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    padding: 28px;
+    position: relative;
+    transition: border-color 0.3s, transform 0.3s;
+  }
+
+  .card:hover {
+    border-color: rgba(0,245,255,0.4);
+    transform: translateY(-2px);
+  }
+
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 3px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--cyan), var(--purple));
+  }
+
+  .card-icon {
+    font-size: 28px;
+    margin-bottom: 16px;
+  }
+
+  .card h3 {
+    font-family: 'Orbitron', monospace;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--cyan);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .card p, .card li {
+    font-size: 15px;
+    color: var(--text);
+    font-weight: 300;
+    line-height: 1.7;
+  }
+
+  .card ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .card li::before {
+    content: '▸ ';
+    color: var(--cyan);
+    opacity: 0.6;
+  }
+
+  /* ── PHASES TIMELINE ── */
+  .timeline {
+    position: relative;
+    padding-left: 40px;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 7px;
+    top: 0; bottom: 0;
+    width: 1px;
+    background: linear-gradient(180deg, var(--cyan), var(--purple), var(--pink));
+    opacity: 0.3;
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 48px;
+    padding: 24px 28px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 2px;
+  }
+
+  .tl-item::before {
+    content: '';
+    position: absolute;
+    left: -33px;
+    top: 28px;
+    width: 12px;
+    height: 12px;
+    background: var(--cyan);
+    border-radius: 50%;
+    box-shadow: 0 0 12px var(--cyan);
+  }
+
+  .tl-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+
+  .tl-num {
+    font-family: 'Orbitron', monospace;
+    font-size: 11px;
+    color: var(--cyan);
+    opacity: 0.5;
+    letter-spacing: 2px;
+  }
+
+  .tl-title {
+    font-family: 'Orbitron', monospace;
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 1px;
+  }
+
+  .tl-badge {
+    margin-left: auto;
+    padding: 4px 12px;
+    background: rgba(0,245,255,0.08);
+    border: 1px solid var(--border);
+    font-size: 11px;
+    color: var(--cyan);
+    font-family: 'Orbitron', monospace;
+    letter-spacing: 1px;
+    border-radius: 2px;
+    white-space: nowrap;
+  }
+
+  .tl-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  @media (max-width: 600px) {
+    .tl-body { grid-template-columns: 1fr; }
+  }
+
+  .tl-block h4 {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--purple);
+    margin-bottom: 10px;
+    font-family: 'Orbitron', monospace;
+  }
+
+  .tl-block ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .tl-block li {
+    font-size: 14px;
+    color: var(--text);
+    font-weight: 300;
+    margin-bottom: 6px;
+    padding-left: 14px;
+    position: relative;
+  }
+
+  .tl-block li::before {
+    content: '›';
+    position: absolute;
+    left: 0;
+    color: var(--cyan);
+  }
+
+  /* ── PRICING ── */
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+  }
+
+  .price-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    padding: 32px 24px;
+    text-align: center;
+    transition: border-color 0.3s;
+  }
+
+  .price-card.featured {
+    border-color: var(--cyan);
+    background: rgba(0,245,255,0.06);
+  }
+
+  .price-card h3 {
+    font-family: 'Orbitron', monospace;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--dim);
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  .price-amount {
+    font-family: 'Orbitron', monospace;
+    font-size: 32px;
+    font-weight: 900;
+    color: #fff;
+    margin-bottom: 4px;
+  }
+
+  .price-amount span {
+    color: var(--cyan);
+  }
+
+  .price-desc {
+    font-size: 13px;
+    color: var(--dim);
+    margin-bottom: 24px;
+  }
+
+  .price-features {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+  }
+
+  .price-features li {
+    font-size: 14px;
+    color: var(--text);
+    padding: 6px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .price-features li::before {
+    content: '✓  ';
+    color: var(--cyan);
+    font-weight: 700;
+  }
+
+  /* ── WARNINGS ── */
+  .warnings {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+  }
+
+  .warning-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 20px;
+    background: rgba(255,45,120,0.04);
+    border: 1px solid rgba(255,45,120,0.15);
+    border-radius: 2px;
+  }
+
+  .warning-icon {
+    color: var(--pink);
+    font-size: 18px;
+    margin-top: 2px;
+    flex-shrink: 0;
+  }
+
+  .warning-text {
+    font-size: 14px;
+    color: var(--text);
+    font-weight: 300;
+    line-height: 1.6;
+  }
+
+  /* ── DIVIDER ── */
+  .divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--border), transparent);
+    margin: 0 auto;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 48px;
+    border-top: 1px solid var(--border);
+  }
+
+  footer p {
+    font-family: 'Orbitron', monospace;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--dim);
+    text-transform: uppercase;
+  }
+
+  footer span {
+    color: var(--cyan);
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">Pascal // Consultant IA</div>
+  <ul class="nav-links">
+    <li><a href="#phases">Phases</a></li>
+    <li><a href="#livrables">Livrables</a></li>
+    <li><a href="#tarifs">Tarifs</a></li>
+    <li><a href="#erreurs">Erreurs</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-tag">Méthodologie · v1.0 · 2026</div>
+  <h1>Conduire un projet<br>d'Automatisation & IA<br>de A à Z</h1>
+  <p>De la découverte client à la passation finale — une méthode terrain pour des projets qui livrent vraiment.</p>
+  <div class="hero-phases">
+    <div class="phase-pill">01 · Découverte</div>
+    <div class="phase-pill">02 · Cadrage</div>
+    <div class="phase-pill">03 · Design</div>
+    <div class="phase-pill">04 · Construction</div>
+    <div class="phase-pill">05 · Tests</div>
+    <div class="phase-pill">06 · Formation</div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- PHASES -->
+<section id="phases">
+  <div class="section-number">// 01 — MÉTHODOLOGIE</div>
+  <div class="section-title">Les <span>6 phases</span> du projet</div>
+  <div class="section-sub">Chaque phase a un objectif clair, des questions précises et des livrables définis.</div>
+
+  <div class="timeline">
+
+    <div class="tl-item">
+      <div class="tl-header">
+        <span class="tl-num">PHASE 01</span>
+        <span class="tl-title">Découverte & Audit</span>
+        <span class="tl-badge">Semaine 1</span>
+      </div>
+      <div class="tl-body">
+        <div class="tl-block">
+          <h4>Questions clés</h4>
+          <ul>
+            <li>Quelles tâches te prennent le plus de temps ?</li>
+            <li>Qu'est-ce qui se répète et devrait être automatique ?</li>
+            <li>Quels outils utilises-tu ? Se parlent-ils ?</li>
+            <li>Où vivent tes données ? Qui les met à jour ?</li>
+            <li>C'est quoi le succès dans 3 mois ?</li>
+          </ul>
+        </div>
+        <div class="tl-block">
+          <h4>Livrables</h4>
+          <ul>
+            <li>Compte-rendu d'audit (1-2 pages)</li>
+            <li>Carte des flux actuels (avant / après)</li>
+            <li>Liste des douleurs priorisées</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-header">
+        <span class="tl-num">PHASE 02</span>
+        <span class="tl-title">Cadrage & Proposition</span>
+        <span class="tl-badge">Fin semaine 1</span>
+      </div>
+      <div class="tl-body">
+        <div class="tl-block">
+          <h4>Ce que tu définis</h4>
+          <ul>
+            <li>Ce qui est inclus dans la mission</li>
+            <li>Ce qui n'est PAS inclus (hors scope)</li>
+            <li>Architecture en 1 schéma simple</li>
+            <li>Gains attendus et risques identifiés</li>
+          </ul>
+        </div>
+        <div class="tl-block">
+          <h4>Livrables</h4>
+          <ul>
+            <li>Proposition commerciale (1-3 pages)</li>
+            <li>Planning validé</li>
+            <li>Tarif et jalons de paiement</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-header">
+        <span class="tl-num">PHASE 03</span>
+        <span class="tl-title">Design de la solution</span>
+        <span class="tl-badge">Semaine 2</span>
+      </div>
+      <div class="tl-body">
+        <div class="tl-block">
+          <h4>Les étapes</h4>
+          <ul>
+            <li>Cartographier le flux cible (schéma visuel)</li>
+            <li>Choisir les outils (Make, n8n, Claude API...)</li>
+            <li>Identifier triggers et actions</li>
+            <li>Valider le schéma avec le client avant de construire</li>
+          </ul>
+        </div>
+        <div class="tl-block">
+          <h4>Livrables</h4>
+          <ul>
+            <li>Schéma du flux validé</li>
+            <li>Liste des outils et accès nécessaires</li>
+            <li>Fiche de collecte des accès client</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-header">
+        <span class="tl-num">PHASE 04</span>
+        <span class="tl-title">Construction & Déploiement</span>
+        <span class="tl-badge">Semaines 2-4</span>
+      </div>
+      <div class="tl-body">
+        <div class="tl-block">
+          <h4>Bonnes pratiques</h4>
+          <ul>
+            <li>Récupère tous les accès en une fois</li>
+            <li>Avance par blocs fonctionnels testables</li>
+            <li>Nomme tes scénarios Make clairement</li>
+            <li>Prévois un fallback si ça échoue</li>
+            <li>Documente en cours de route</li>
+          </ul>
+        </div>
+        <div class="tl-block">
+          <h4>Si tu utilises l'IA</h4>
+          <ul>
+            <li>Commence par un prompt simple et fiable</li>
+            <li>Teste sur des cas réels du client</li>
+            <li>Toujours une validation humaine pour les décisions critiques</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-header">
+        <span class="tl-num">PHASE 05</span>
+        <span class="tl-title">Tests & Validation</span>
+        <span class="tl-badge">Semaines 3-4</span>
+      </div>
+      <div class="tl-body">
+        <div class="tl-block">
+          <h4>Types de tests</h4>
+          <ul>
+            <li>Cas nominal : tout se passe bien</li>
+            <li>Cas limite : données manquantes, champs vides</li>
+            <li>Cas d'erreur : outil tiers indisponible</li>
+            <li>Test utilisateur : client seul, sans toi</li>
+          </ul>
+        </div>
+        <div class="tl-block">
+          <h4>Livrables</h4>
+          <ul>
+            <li>Rapport de tests (testé / passé / corrigé)</li>
+            <li>Validation écrite du client</li>
+            <li>Critères d'acceptation confirmés</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-header">
+        <span class="tl-num">PHASE 06</span>
+        <span class="tl-title">Formation & Passation</span>
+        <span class="tl-badge">Semaines 4-5</span>
+      </div>
+      <div class="tl-body">
+        <div class="tl-block">
+          <h4>Formation</h4>
+          <ul>
+            <li>1h max en visio — montre, fais faire, laisse faire</li>
+            <li>Enregistre la session (Loom)</li>
+            <li>Guide utilisateur simple (pas technique)</li>
+            <li>FAQ des problèmes courants</li>
+          </ul>
+        </div>
+        <div class="tl-block">
+          <h4>Passation</h4>
+          <ul>
+            <li>Transfère les propriétés des comptes</li>
+            <li>Documente les accès dans un gestionnaire</li>
+            <li>Propose un forfait maintenance mensuel</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- LIVRABLES -->
+<section id="livrables">
+  <div class="section-number">// 02 — SYNTHÈSE</div>
+  <div class="section-title">Ce que tu <span>livres</span> à chaque étape</div>
+  <div class="section-sub">Un livrable par phase. Le client sait toujours où on en est.</div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-icon">🔍</div>
+      <h3>Phase 1</h3>
+      <ul>
+        <li>Compte-rendu d'audit</li>
+        <li>Carte des flux actuels</li>
+        <li>Douleurs priorisées</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-icon">📋</div>
+      <h3>Phase 2</h3>
+      <ul>
+        <li>Proposition commerciale</li>
+        <li>Périmètre signé</li>
+        <li>Planning validé</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-icon">🗺️</div>
+      <h3>Phase 3</h3>
+      <ul>
+        <li>Schéma du flux validé</li>
+        <li>Liste des outils</li>
+        <li>Accès collectés</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-icon">⚙️</div>
+      <h3>Phase 4</h3>
+      <ul>
+        <li>Solution déployée</li>
+        <li>Documentation technique</li>
+        <li>Scénarios nommés et logués</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-icon">✅</div>
+      <h3>Phase 5</h3>
+      <ul>
+        <li>Rapport de tests</li>
+        <li>Validation client écrite</li>
+        <li>Critères confirmés</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-icon">🎓</div>
+      <h3>Phase 6</h3>
+      <ul>
+        <li>Guide utilisateur</li>
+        <li>Enregistrement Loom</li>
+        <li>Passation des accès</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- TARIFS -->
+<section id="tarifs">
+  <div class="section-number">// 03 — COMMERCIAL</div>
+  <div class="section-title">Grille <span>tarifaire</span> indicative</div>
+  <div class="section-sub">Point de départ pour le marché PME / indépendants en France. À ajuster selon tes retours terrain.</div>
+
+  <div class="pricing-grid">
+    <div class="price-card">
+      <h3>Automatisation simple</h3>
+      <div class="price-amount">500 <span>→</span> 1 500 €</div>
+      <div class="price-desc">1-3 scénarios Make, outils existants</div>
+      <ul class="price-features">
+        <li>Audit & cadrage</li>
+        <li>Déploiement Make/Zapier</li>
+        <li>Formation 1h</li>
+      </ul>
+    </div>
+    <div class="price-card featured">
+      <h3>Automatisation intermédiaire</h3>
+      <div class="price-amount">1 500 <span>→</span> 4 000 €</div>
+      <div class="price-desc">Plusieurs flux, CRM / Notion intégrés</div>
+      <ul class="price-features">
+        <li>Audit complet</li>
+        <li>Architecture multi-flux</li>
+        <li>Documentation + formation</li>
+      </ul>
+    </div>
+    <div class="price-card">
+      <h3>Implémentation IA</h3>
+      <div class="price-amount">2 000 <span>→</span> 6 000 €</div>
+      <div class="price-desc">Agent IA, prompt engineering, traitement données</div>
+      <ul class="price-features">
+        <li>Design de l'agent</li>
+        <li>Intégration API Claude / GPT</li>
+        <li>Tests approfondis</li>
+      </ul>
+    </div>
+    <div class="price-card">
+      <h3>Maintenance mensuelle</h3>
+      <div class="price-amount">150 <span>→</span> 500 €</div>
+      <div class="price-desc">Suivi, surveillance, mises à jour</div>
+      <ul class="price-features">
+        <li>1h d'intervention/mois</li>
+        <li>Monitoring des erreurs</li>
+        <li>Évolutions mineures</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ERREURS -->
+<section id="erreurs">
+  <div class="section-number">// 04 — RETOURS D'EXPÉRIENCE</div>
+  <div class="section-title">Erreurs <span>à éviter</span></div>
+  <div class="section-sub">Les pièges classiques des premières missions. En connaître un est une chance. En répéter un est un choix.</div>
+
+  <div class="warnings">
+    <div class="warning-item">
+      <div class="warning-icon">✗</div>
+      <div class="warning-text">Commencer à construire sans avoir validé le schéma avec le client. Tu risques de livrer la mauvaise chose.</div>
+    </div>
+    <div class="warning-item">
+      <div class="warning-icon">✗</div>
+      <div class="warning-text">Demander les accès au fil de l'eau. Récupère tout en une liste au démarrage, sinon ça ralentit tout.</div>
+    </div>
+    <div class="warning-item">
+      <div class="warning-icon">✗</div>
+      <div class="warning-text">Livrer sans former. Le client n'utilise pas, est déçu, et tu portes la responsabilité de l'échec.</div>
+    </div>
+    <div class="warning-item">
+      <div class="warning-icon">✗</div>
+      <div class="warning-text">Oublier les cas d'erreur. Ça plante en production, mauvaise image, urgence à gérer.</div>
+    </div>
+    <div class="warning-item">
+      <div class="warning-icon">✗</div>
+      <div class="warning-text">Ne pas définir le hors-scope. Le client revient avec 10 nouvelles demandes "incluses dans la mission".</div>
+    </div>
+    <div class="warning-item">
+      <div class="warning-icon">✗</div>
+      <div class="warning-text">Sous-tarifer par manque de confiance. Démarre avec des petits projets pour calibrer, mais ne travaille pas à perte.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Pascal · Consultant <span>Automatisation & IA</span> · 2026</p>
+</footer>
+
+</body>
+</html>
