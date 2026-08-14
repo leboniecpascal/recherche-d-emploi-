@@ -168,6 +168,10 @@ Crée une nouvelle entrée dans cette base avec :
 - **Détail des paris** : le détail complet de chaque pari (match, sélection, cote, source, analyse)
 - **Signal d'alerte** : le signal d'alerte s'il y en a un, sinon laisse vide
 - **Publié TikTok** : laisse décoché par défaut (Pascal le coche lui-même une fois la vidéo publiée)
+- **Parié** : laisse décoché par défaut (Pascal coche lui-même s'il a réellement misé)
+- **Montant** : laisse vide par défaut (Pascal renseigne lui-même la somme misée)
+- **Cote finale** : Pascal peut la corriger lui-même après coup avec la cote réelle obtenue au moment de la mise (les bookmakers évoluent les cotes en continu) ; ne jamais écraser une cote que Pascal a déjà modifiée manuellement
+- **Gain** : ne rien renseigner ici, c'est une formule automatique (Montant × (Cote finale - 1) si Gagné, -Montant si Perdu, 0 sinon) qui se calcule seule dès que Montant et Résultat sont remplis
 
 Confirme brièvement à Pascal que le combiné a été tracé, avec le lien vers l'entrée créée. Ne bloque jamais la présentation du combiné en attendant ce traçage : présente d'abord le combiné (Phase 5), trace ensuite.
 
