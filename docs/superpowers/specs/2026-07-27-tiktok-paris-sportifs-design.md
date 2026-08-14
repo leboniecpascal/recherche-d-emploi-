@@ -3,6 +3,7 @@
 **Date :** 2026-07-27
 **Auteur :** Pascal (via Claude Code)
 **Statut :** Approuvé, prêt pour plan d'implémentation
+**Nom de travail de la chaîne :** Le Combiné
 
 ---
 
@@ -41,9 +42,16 @@ Réutilisation de l'architecture 5 agents Make existante (voir `livrables/tiktok
 | **4 — Validation** | Contrôle qualité avant publication | Critères techniques identiques à la version foot (durée, accroche, audio, format) **+ critère légal obligatoire** : présence du disclaimer, absence de tout lien/code promo/vocabulaire de vente de pronostics. Si ce critère légal échoue, la vidéo est bloquée, pas juste régénérée |
 | **5 — Publication** | Poste aux bons horaires | Créneaux avant-match, pause déjeuner (12h-13h), soir (18h30-20h30), samedi après-midi — mêmes créneaux que la version foot |
 
-**Outils** : Make (orchestration), Claude API (script), ElevenLabs (voix), Shotstack (montage), Publer (publication), API cotes (Winamax/Betclic ou équivalent).
+**Outils — Phase 1 (économique, 0€/mois)** :
+- Script : généré dans une conversation Claude classique (déjà inclus dans l'abonnement de Pascal), pas d'API payante au démarrage
+- Voix off : voix automatique gratuite de CapCut
+- Montage : CapCut manuel (Pascal le connaît déjà)
+- Publication : programmation native TikTok (gratuite)
+- Cotes/matchs : source gratuite si disponible (ex. the-odds-api.com, tier gratuit), sinon récupération manuelle quotidienne
 
-**Budget estimé** : proche de la version foot (~70-80€/mois), légèrement inférieur car pas de génération d'images IA complexe nécessaire.
+**Outils — Phase 2 (automatisation, une fois le format validé)** : Make (orchestration), Claude API (script), ElevenLabs (voix), Shotstack (montage), Publer (publication). Budget alors proche de la version foot (~70-80€/mois), légèrement inférieur car pas de génération d'images IA complexe nécessaire.
+
+La Phase 1 sert à valider que le contenu plaît avant d'investir dans l'automatisation payante.
 
 ## Plateformes
 

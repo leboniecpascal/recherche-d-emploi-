@@ -6,7 +6,9 @@
       "Skill(update-config)",
       "Skill(update-config:*)",
       "mcp__claude_ai_Gmail__label_thread",
-      "mcp__claude_ai_Gmail__unlabel_thread"
+      "mcp__claude_ai_Gmail__unlabel_thread",
+      "mcp__claude_ai_Google_Drive__create_file",
+      "mcp__claude_ai_Make__app-module_get"
     ]
   }
 }

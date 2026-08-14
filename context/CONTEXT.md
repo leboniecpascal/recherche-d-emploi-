@@ -10,6 +10,7 @@ Fichier de contexte personnel de Pascal. Mis à jour au fil des sessions.
 - **Lieu de vie :** Caumont-sur-Durance
 - **Situation familiale :** Papa célibataire de deux enfants
 - **Statut professionnel :** En reconversion réussie comme Product Builder, en recherche active d'emploi ou de mission freelance
+- **Adresse mail de contact :** leboniecpascal@gmail.com
 
 ---
 
@@ -23,14 +24,14 @@ Fichier de contexte personnel de Pascal. Mis à jour au fil des sessions.
 ## Objectifs prioritaires
 
 ### Court terme
-1. Décrocher un emploi ou démarrer une activité freelance (idéalement dans un contexte d'apprentissage continu)
-2. Lancer 2 à 3 chaînes TikTok pour les monétiser
-3. Améliorer l'organisation quotidienne : mails, rendez-vous, création de contenu
+1. Décrocher un CDI en IA / no-code / automatisation, proche de Caumont-sur-Durance si possible, avec un bon salaire (priorité absolue, sécurise tout le reste)
+2. Lancer une chaîne TikTok automatisée (niche à définir, s'inspirer de ce qui marche, forte automatisation de la production)
+3. Mettre en place une analyse quotidienne de paris sportifs (cote safe du jour, option live Winamax pour viser environ 2)
 
 ### Long terme
 - Devenir un expert reconnu dans son domaine
+- Une fois le CDI obtenu, investir dans l'immobilier en achat-revente, en parallèle du poste salarié
 - Lancer plusieurs projets entrepreneuriaux
-- Investissements immobiliers et financiers
 
 ---
 
@@ -38,8 +39,10 @@ Fichier de contexte personnel de Pascal. Mis à jour au fil des sessions.
 
 | Projet | Statut | Notes |
 |--------|--------|-------|
-| Chaînes TikTok | En démarrage | Objectif de monétisation sur 2-3 chaînes |
-| Recherche emploi/freelance | En cours | Product Builder, contexte d'apprentissage privilégié |
+| Recherche CDI IA / No-code / Automatisation | En cours, priorité n°1 | Idéalement proche de Caumont-sur-Durance, bon salaire ; piste identifiée à Aix-en-Provence (Make/Airtable). Candidatures envoyées, en attente de réponse : Xefi (agence Avignon), Bienfait, Data Lumen, Gojob (Product Builder), Keyrus (AI Engineer), We Smart Nocode. CV révisé disponible (`livrables/cv-pascal-revise-2026.md`) |
+| Exploration chaîne TikTok foot | Idée en exploration | Distincte du Combiné (paris sportifs). Livrable d'architecture initial : `livrables/tiktok/architecture-tiktok-foot.pdf` |
+| Chaîne TikTok "Le Combiné" / paris sportifs | En cours | Design et plan validés le 27/07 (`docs/superpowers/specs` et `plans`). Compte TikTok créé le 30/07 sous le nom "Parieuse Amateur 87" (pas encore de première publication). Contenu gratuit, sans VIP ni lien affilié, basé sur la skill /pari, disclaimer jeu responsable obligatoire. Reste à faire : vérifier la bio, créer `regles-editoriales.md`, scénario Make de veille des cotes, publier la 1ère vidéo |
+| Paris sportifs quotidien | En cours | Skill /pari : cote safe du jour (~1,50), option live Winamax pour viser ~2 ; sert aussi de moteur de contenu à la chaîne TikTok ci-dessus |
 | Jarvis (cet outil) | En cours | Mise en place de l'assistant IA personnel |
 
 ---
