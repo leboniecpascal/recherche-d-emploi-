@@ -4,6 +4,15 @@ Journal des sessions. Mis à jour automatiquement par Claude via `/update`.
 
 ---
 
+## 2026-08-19
+
+### Piste complément de revenu freelance no-code, statut micro-entreprise
+- Recherche complète sur les moyens légitimes de gagner un complément de revenu depuis la France (sites US comme MyPoints/InboxDollars écartés, inaccessibles hors USA/Canada)
+- Décision : miser sur les missions freelance no-code/automatisation via Malt (meilleur rapport temps/argent, s'appuie sur les compétences réelles de Pascal) plutôt que sur les sondages rémunérés (Toluna, YouGov), gardés comme complément d'appoint en attendant les premières missions
+- Profil Malt préparé (titre, bio, portfolio basé sur Jarvis, l'audit PME BTP, et les scénarios Make du cabinet MSN/Evolias), avec tarifs indicatifs
+- Comparatif des statuts juridiques (micro-entreprise, EURL, SASU, portage salarial) : recommandation micro-entreprise pour démarrer, sans risque financier et compatible avec la recherche de CDI en priorité
+- Tous les fichiers sauvegardés en local sur le bureau de Pascal plutôt que dans le projet, suite à un souci récurrent de déconnexion des connecteurs Notion/Google Drive et à sa préférence pour des fichiers `.txt` accessibles directement (pas de `.md` qui s'ouvrent dans VS Code)
+
 ## 2026-08-07
 
 ### Vague de candidatures, skill /audit, entraînement Make, exploration TikTok foot

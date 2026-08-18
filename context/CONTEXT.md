@@ -44,6 +44,7 @@ Fichier de contexte personnel de Pascal. Mis à jour au fil des sessions.
 | Chaîne TikTok "Le Combiné" / paris sportifs | En cours | Design et plan validés le 27/07 (`docs/superpowers/specs` et `plans`). Compte TikTok créé le 30/07 sous le nom "Parieuse Amateur 87" (pas encore de première publication). Contenu gratuit, sans VIP ni lien affilié, basé sur la skill /pari, disclaimer jeu responsable obligatoire. Reste à faire : vérifier la bio, créer `regles-editoriales.md`, scénario Make de veille des cotes, publier la 1ère vidéo |
 | Paris sportifs quotidien | En cours | Skill /pari : cote safe du jour (~1,50), option live Winamax pour viser ~2 ; sert aussi de moteur de contenu à la chaîne TikTok ci-dessus |
 | Jarvis (cet outil) | En cours | Mise en place de l'assistant IA personnel |
+| Complément de revenu freelance no-code | En cours | Statut choisi : micro-entreprise (simple, zéro coût si zéro CA, compatible avec la recherche de CDI). Profil Malt préparé (Consultant No-Code & Automatisation IA), portfolio basé sur Jarvis + audit PME BTP + scénarios Make cabinet. En attendant les premières missions, complément via Toluna/YouGov/Testapic. Fichiers sur le bureau : `01_Administratif/Travail/Complement de revenu/` |
 
 ---
 
