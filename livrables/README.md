@@ -19,6 +19,7 @@ Ce dossier contient tous les outputs produits par Claude pour Pascal.
 | `tiktok/` | Contenus InkRéaliste : scripts, visuels, légendes, hashtags |
 | `cabinet/` | Livrables conseil / formation : offres, supports, propositions |
 | `ecole/` | Livrables pédagogiques : programmes, fiches, formations |
+| `administration/` | Démarches administratives : listes de documents, suivi de dossiers |
 
 ## Convention de nommage
 

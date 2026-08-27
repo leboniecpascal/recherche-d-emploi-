@@ -53,6 +53,7 @@ Fichier de contexte personnel de Pascal. Mis à jour au fil des sessions.
 - Temps limité (papa célibataire avec deux enfants)
 - Priorité aux solutions pratiques, rapides à mettre en place
 - Solutions qui s'intègrent dans un quotidien chargé
+- Recherche d'emploi/intérim (20/08) : exclut le BTP et la manutention (port de charges). Le poste cariste reste envisageable (conduite d'engin CACES, pas de manutention manuelle). Priorité aux missions tertiaire/informatique/no-code
 
 ---
 

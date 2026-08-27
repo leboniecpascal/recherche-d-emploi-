@@ -62,3 +62,6 @@ yarn-error.log*
 .turbo/
 coverage/
 .nyc_output/
+
+# ── Git worktrees (dossiers de travail liés à d'autres branches) ──────────────
+.claude/worktrees/
