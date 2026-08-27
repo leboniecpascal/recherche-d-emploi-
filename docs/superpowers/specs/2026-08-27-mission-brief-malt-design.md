@@ -6,7 +6,7 @@ Pascal veut une "équipe d'agents IA" pour son activité freelance no-code/autom
 
 Le pipeline complet se découpe en 5 sous-projets indépendants, à construire un par un :
 1. **`mission-brief-malt`** (ce document) : analyse du brief + devis
-2. Suivi des missions (Notion, sur le modèle du tracker paris sportifs)
+2. Suivi des missions (Airtable, client/mission/prix/statut)
 3. Construction de l'automatisation (méthodologie/checklist de livraison)
 4. Relation client (relances, points d'avancement)
 5. Clôture de mission (résumé, tracking final)
@@ -54,7 +54,7 @@ Sauvegardé dans `livrables/malt/<client-slug>/devis.md`.
 ## Hors scope (sous-projets suivants)
 
 - La construction technique de l'automatisation elle-même (sous-projet 3)
-- Le suivi/tracking Notion de la mission (sous-projet 2) — cette skill ne crée pas encore d'entrée Notion, ce sera ajouté quand ce sous-projet existera
+- Le suivi/tracking Airtable de la mission (sous-projet 2) — cette skill ne crée pas encore d'entrée Airtable, ce sera ajouté quand ce sous-projet existera
 - La relation client pendant la mission (sous-projet 4)
 - La clôture de mission (sous-projet 5)
 
