@@ -60,7 +60,8 @@ Ne jamais chercher avec des mots-clés BTP/maçonnerie/chantier, même en creux.
 Pour chaque offre trouvée :
 1. Vérifier le secteur réel de l'entreprise (pas de BTP) en lisant la description, pas seulement le titre
 2. Vérifier qu'aucune mention de manutention manuelle/port de charges n'apparaît comme tâche principale
-3. Si un doute existe sur une offre par ailleurs intéressante, la présenter quand même mais signaler clairement le doute à vérifier avec l'agence
+3. Vérifier la fraîcheur de publication : ne garder que les offres publiées depuis 1 à 2 jours maximum. Exception le lundi (pour couvrir le weekend non couvert par la routine) : élargir à 3 jours. Si la date de publication n'est pas trouvable, le signaler plutôt que de l'exclure ou de l'inclure au hasard
+4. Si un doute existe sur une offre par ailleurs intéressante, la présenter quand même mais signaler clairement le doute à vérifier avec l'agence
 
 ---
 

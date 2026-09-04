@@ -59,7 +59,7 @@ Pour chaque offre trouvée :
 2. Vérifier si l'entreprise fait déjà partie des candidatures envoyées listées dans `context/CONTEXT.md`
    - Si c'est la même offre déjà connue → ne pas la représenter comme nouvelle
    - Si c'est une nouvelle offre de la même entreprise → le signaler explicitement ("nouvelle offre chez [entreprise], différente de ta candidature du [date]")
-3. Écarter les offres manifestement obsolètes (plus de 30 jours sans republication) sans le préciser sauf si c'est la seule piste trouvée, auquel cas le signaler honnêtement
+3. Ne garder que les offres publiées depuis 1 à 2 jours maximum. Exception le lundi (pour couvrir le weekend non couvert par la routine) : élargir à 3 jours. Si la date de publication n'est pas trouvable, le signaler plutôt que de l'exclure ou de l'inclure au hasard
 
 ---
 
