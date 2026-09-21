@@ -4,6 +4,29 @@ Journal des sessions. Mis à jour automatiquement par Claude via `/update`.
 
 ---
 
+## 2026-09-21
+
+### Lancement concret du profil Malt, découverte du blocage SIRET
+- Veille du matin : Malt Tech Trends 2026 (demande n8n x14 en un an, compétences agents IA x60 en France, TJM des intégrateurs d'automatisation entre 700 et 1500 euros, PME de moins de 1000 salariés en moteur de la demande) et seuils réels du TikTok Creator Rewards Program (10 000 abonnés, 100 000 vues sur 30 jours, vidéos de plus d'une minute obligatoires pour être rémunéré)
+- Constat important : les 5 commits "skill ... Malt" du 27/08 sont des documents de design dans `docs/superpowers/specs/`, pas des skills. Aucun fichier dans `.claude/skills/`, aucune commande `/mission-brief` ou `/mission-suivi` ne fonctionne. 5 plans écrits, 0 outil opérationnel
+- Point de départ clarifié : aucun compte Malt créé, et surtout **micro-entreprise pas encore déclarée**. Sans SIRET, un profil Malt ne peut pas être validé ni rendu visible, quelle que soit sa qualité
+- Décision de positionnement tarifaire : TJM affiché à 400 euros/jour, contre 250 à 300 dans le brouillon du 19/08. Raisonnement : un TJM trop bas signale un manque d'expérience aux PME et place sur le segment le plus concurrentiel. Fourchettes forfait revues à la hausse également (scénario Make simple passé de 150-300 à 300-500 euros)
+- Correction du positionnement de la bio : suppression de la mention "Product Builder en reconversion", ajout d'un paragraphe de cas d'usage concrets lisibles par un dirigeant de TPE
+- Point de vigilance soulevé : vérifier auprès de la conseillère France Travail l'impact d'une création de micro-entreprise sur le réexamen IPR en cours avant de déclarer
+- Livrable produit : `livrables/malt/profil-malt-todo-notion.md`, to-do complète en 4 blocs (déclaration INPI, remplissage du profil, contenu prêt à copier-coller, entretien après publication), formatée pour être collée directement dans une page Notion
+- Connecteurs MCP toujours déconnectés dans la session (même problème que le 30/07 et le 19/08). Choix de produire le livrable en markdown collable plutôt que de redémarrer et perdre la session
+
+## 2026-08-27 au 2026-09-20
+
+### Rattrapage : pipeline Malt conçu, skills de veille emploi, ouverture d'un second canal de recherche
+> Entrée reconstituée à partir des commits et des livrables, les sessions n'avaient pas été tracées.
+
+- Conception du pipeline complet de missions Malt en 5 briques, toutes au stade design uniquement : `mission-brief-malt` (analyse du brief et devis), suivi des missions sur Airtable, `mission-build-malt` (construction de l'automatisation), `relation-client-malt` (relances et points d'avancement), `mission-cloture-malt`. Décision au passage : suivi des missions sur Airtable et non sur Notion
+- Création de deux skills de recherche d'emploi, `recherche-emploi-nocode-ia` et `recherche-emploi-cariste`, puis ajout d'un filtre de fraîcheur des offres sur les deux (1 à 2 jours, 3 jours le lundi)
+- Ouverture d'un second canal de recherche d'emploi, terrain et tertiaire, en parallèle du canal no-code/IA : candidatures Le Roy Logistique (chef d'équipe), MSA Avignon, Koesio, Dalkia, OMAG Mollégès, approvisionneur Saint-Rémy, technicien surveillance Saint-Rémy, police municipale de Châteaurenard, Terre de Provence (conseiller numérique)
+- Suivi administratif intérim et courriers divers (mail à l'agence sur le refus du 2x8, mail à la conseillère d'indemnisation France Travail)
+- Production de deux documents d'orientation : `livrables/fiche-metier-ai-automation-builder.md` et `livrables/opportunites-revenus-ia-2026.md`
+
 ## 2026-08-19
 
 ### Piste complément de revenu freelance no-code, statut micro-entreprise
