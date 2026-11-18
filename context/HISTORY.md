@@ -4,6 +4,30 @@ Journal des sessions. Mis à jour automatiquement par Claude via `/update`.
 
 ---
 
+## 2026-11-16 au 2026-11-18
+
+### Micro-entreprise déclarée, profil Malt lancé, potager et poker
+- **Micro-entreprise déclarée**, en attente de validation et du SIRET. Rappel posé : demander l'ACRE à l'URSSAF dans les 60 jours suivant le début d'activité
+- **Compte Malt créé et profil commencé** : titre "Consultant No-Code & Automatisation IA" (le titre prévu dans la to-do dépassait la limite Malt de 50 caractères), 5 compétences clés conseillées (Make, Airtable, Automatisation, No-code, Agent IA). Le reste du profil sera fini à réception du SIRET
+- Recherche CAC 40 à Avignon : livrable `livrables/cac40-avignon-recrutement.md` transformé en fiche Notion "CAC 40 à Avignon, qui recrute" avec une base de 14 entreprises et une colonne de suivi. Constat : aucune offre no-code/IA chez ces groupes à Avignon
+- Recherche Indeed France entière (n8n, Make, agent IA, consultant no-code) : deux pistes sérieuses, Enerlia (Product Builder, Caen en partie à distance) et ID Group (Growth & Agents IA, télétravail). Tut Tut (Avignon) repéré via un stage automatisation, Pascal a refusé la candidature spontanée proposée
+- Nouveau projet **potager** : page Notion "Mon potager débutant, le protocole" (pleine terre en lasagne recommandée plutôt que des bacs, pour le coût), avec schéma de la méthode lasagne
+- Nouveau projet **poker** : cours Notion "Poker, de débutant à pro" en 6 niveaux, schémas interactifs (positions, ranges avec quiz, cote du pot), journal de sessions. Séance d'exercices sur la cote du pot : méthode acquise, 5 exercices corrigés ajoutés au niveau 3. Correction faite : outs × 2 dans le cas normal, × 4 seulement à tapis au flop
+- Recette du quotidien envoyée dans Notion (escalopes de porc sauce champignons, poêlée de légumes)
+- Préférence notée : Pascal veut avancer question par question dans les exercices, sans qu'on donne la réponse à sa place
+
+## 2026-09-23
+
+### Réexamen IPR accepté, le blocage micro-entreprise tombe
+- **Réexamen IPR accepté.** C'est le déblocage de la piste freelance : la déclaration de micro-entreprise sur l'INPI n'a plus de raison d'attendre. Droits à l'ARE ouverts
+- Création de la page Notion de la to-do Malt à partir de `livrables/malt/profil-malt-todo-notion.md` : "Profil Malt, de zéro à publié", page privée, 23 cases à cocher et les blocs de contenu copiables pour le profil
+- Recherche sur le cumul ARE et micro-entreprise. Points retenus : créer la micro n'annule pas les allocations, il faut rester inscrit et déclarer son CA chaque mois ; abattement sur le CA (34 % en BNC libéral, 50 % en BIC services) puis déduction de 70 % du montant retenu sur l'allocation du mois ; les jours non versés sont reportés, donc la date de fin de droits recule et rien n'est perdu en facturant
+- **Deux échéances identifiées.** Depuis le 1er avril 2025, le cumul ARE/revenus est plafonné à 60 % du nombre de jours de droits restants **à la date de création**, donc pas de déclaration trop en avance si aucune facturation n'est prévue. Et l'ACRE est passée à 25 % pour les activités créées depuis le 1er juillet 2026, elle n'est plus automatique et doit être demandée à l'URSSAF dans les 60 jours suivant le début d'activité, sinon elle est perdue
+- Décision : **ARCE écartée**. Toucher 60 % des droits en capital couperait l'ARE mensuelle, incompatible avec la priorité CDI qui reste le cap
+- Mail à la conseillère France Travail rédigé puis simplifié à la demande de Pascal (demander une explication du fonctionnement plutôt que poser une liste de questions techniques), **envoyé le 23/09**, réponse en attente. Livrable : `livrables/mail-conseillere-micro-entreprise-ipr.md`
+- Mail et explications intégrés directement dans la page Notion, sous la tâche concernée : encadré récapitulatif du cumul et toggle contenant le mail
+- Note de méthode : les connecteurs MCP fonctionnaient cette fois, contrairement aux sessions du 30/07, 19/08 et 21/09
+
 ## 2026-09-21
 
 ### Lancement concret du profil Malt, découverte du blocage SIRET
