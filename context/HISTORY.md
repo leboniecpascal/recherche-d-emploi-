@@ -4,6 +4,16 @@ Journal des sessions. Mis à jour automatiquement par Claude via `/update`.
 
 ---
 
+## 2026-11-29
+
+### Micro-entreprise immatriculée, modèle de facture, sortie de Binance
+- **Synthèse INPI reçue : micro-entreprise immatriculée au RNE le 18/11/2026.** Nom commercial PL AUTOMATISATION, SIRET 132 511 387 00012, APE 6202A, début d'activité le 03/11/2026. Deux activités : automatisation (principale, libérale) et petit bricolage "homme toutes mains" (secondaire, artisanale)
+- **ACRE : date limite calculée au 02/01/2027.** Date de début d'activité renseignée dans `context/rappel-acre.md`, le hook calcule désormais le délai restant à chaque session
+- Point soulevé : régime déclaré en Micro BIC alors que l'activité principale est libérale (normalement BNC). À faire vérifier par le SIE ou l'URSSAF
+- Le SIRET débloque la finalisation du profil Malt
+- Modèle de facture créé à partir d'une facture d'exemple (celle d'un autre auto-entrepreneur, à laquelle il manquait plusieurs mentions obligatoires) : `livrables/administration/factures/modele-facture-pl-automatisation.pdf`. Ajouts : mention EI, échéance, pénalités de retard et indemnité de 40 €, nature de l'opération, SIREN du client. Fonctionnement retenu : Pascal donne le client, la prestation et le montant, Claude génère la facture numérotée
+- Binance France ferme les comptes de ses clients français le 31/12/2026 (pas d'agrément MiCA, frais de tenue de compte depuis le 29/11, achats et ventes suspendus, retraits seuls possibles). Destination retenue pour les cryptos : Trust Wallet, dont Pascal a récupéré la phrase secrète. Ledger évoquée pour plus tard si le montant le justifie
+
 ## 2026-11-16 au 2026-11-18
 
 ### Micro-entreprise déclarée, profil Malt lancé, potager et poker
