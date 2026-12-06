@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Facture 2026-001 MSN (brouillon)</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; color: #1d2b36; font-size: 10.5pt; }
+  .page { width: 210mm; min-height: 297mm; position: relative; padding: 0 16mm 30mm; height: 297mm; overflow: hidden; }
+  .band { position: absolute; top: 0; left: 0; right: 0; height: 78mm; background: #cdeefa;
+          clip-path: polygon(0 0, 100% 0, 100% 72%, 0 100%); z-index: -1; }
+  .top { display: flex; justify-content: space-between; padding-top: 14mm; }
+  .emetteur .nom { font-size: 17pt; font-weight: 700; letter-spacing: .5px; color: #0d5c75; }
+  .emetteur div { line-height: 1.5; }
+  .titre { text-align: right; }
+  .titre h1 { margin: 0; font-size: 24pt; color: #0d5c75; letter-spacing: 2px; }
+  .titre table { margin-left: auto; margin-top: 4mm; border-collapse: collapse; }
+  .titre td { padding: 1mm 0 1mm 6mm; }
+  .titre td:first-child { color: #4a6472; text-align: right; }
+  .titre td:last-child { font-weight: 600; }
+  .client { margin-top: 12mm; margin-left: auto; width: 82mm; border-left: 3px solid #0d5c75; padding: 2mm 0 2mm 5mm; line-height: 1.5; }
+  .client .lbl { font-size: 8.5pt; color: #4a6472; text-transform: uppercase; letter-spacing: 1px; }
+  .client .nom { font-weight: 700; font-size: 11.5pt; }
+  .objet { margin-top: 7mm; }
+  table.lignes { width: 100%; border-collapse: collapse; margin-top: 4mm; }
+  .lignes th { background: #0d5c75; color: #fff; font-weight: 600; padding: 2.5mm 3mm; text-align: left; font-size: 9.5pt; }
+  .lignes td { padding: 2.2mm 3mm; border-bottom: 1px solid #d5e3ea; vertical-align: top; }
+  .lignes .num { text-align: right; white-space: nowrap; }
+  .totaux { margin-top: 6mm; margin-left: auto; width: 80mm; border-collapse: collapse; }
+  .totaux td { padding: 2mm 3mm; }
+  .totaux td:last-child { text-align: right; }
+  .totaux tr.net td { background: #0d5c75; color: #fff; font-weight: 700; font-size: 12pt; }
+  .tva { margin-top: 3mm; text-align: right; font-weight: 600; }
+  .conditions { margin-top: 7mm; font-size: 9pt; line-height: 1.55; color: #33454f; }
+  .conditions h3 { font-size: 9.5pt; margin: 0 0 1.5mm; color: #0d5c75; text-transform: uppercase; letter-spacing: 1px; }
+  .ph { background: #fff3b0; padding: 0 1mm; color: #1d2b36; }
+  footer { position: absolute; bottom: 12mm; left: 16mm; right: 16mm; text-align: center; font-size: 8.5pt;
+           color: #4a6472; border-top: 1px solid #d5e3ea; padding-top: 3mm; line-height: 1.55; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="band"></div>
+
+  <div class="top">
+    <div class="emetteur">
+      <div class="nom">PL AUTOMATISATION</div>
+      <div>Pascal Le Boniec, EI</div>
+      <div>13 chemin du Clos des Serres</div>
+      <div>84510 Caumont-sur-Durance</div>
+      <div>07 81 03 35 01</div>
+      <div>leboniecpascal@gmail.com</div>
+    </div>
+    <div class="titre">
+      <h1>FACTURE</h1>
+      <table>
+        <tr><td>N°</td><td>2026-001</td></tr>
+        <tr><td>Date d'émission</td><td>06/12/2026</td></tr>
+        <tr><td>Période de la prestation</td><td>du 26/11 au 30/11/2026</td></tr>
+        <tr><td>Échéance</td><td>05/01/2027</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="client">
+    <div class="lbl">Facturé à</div>
+    <div class="nom">MSN <span class="ph">(raison sociale à compléter)</span></div>
+    <div><span class="ph">Adresse</span></div>
+    <div><span class="ph">Code postal, Ville</span></div>
+    <div>SIREN : <span class="ph">000 000 000</span></div>
+  </div>
+
+  <div class="objet"><strong>Nature de l'opération :</strong> prestation de services</div>
+
+  <table class="lignes">
+    <thead>
+      <tr><th style="width:52%">Désignation</th><th class="num">Quantité</th><th class="num">Prix unitaire HT</th><th class="num">Total HT</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Journée de main-d'œuvre, 26/11/2026, chantier Fermaud et Alstom : aide à la mise en place de la mezzanine et du faux plafond</td>
+        <td class="num">1 jour</td>
+        <td class="num">150,00 €</td>
+        <td class="num">150,00 €</td>
+      </tr>
+      <tr>
+        <td>Journée de main-d'œuvre, 27/11/2026, chantier Fermaud : aide à la mise en place de la mezzanine</td>
+        <td class="num">1 jour</td>
+        <td class="num">150,00 €</td>
+        <td class="num">150,00 €</td>
+      </tr>
+      <tr>
+        <td>Journée de main-d'œuvre, 30/11/2026, chantier Fermaud : aide à la mise en place de la mezzanine</td>
+        <td class="num">1 jour</td>
+        <td class="num">150,00 €</td>
+        <td class="num">150,00 €</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <table class="totaux">
+    <tr><td>Total HT (3 jours)</td><td>450,00 €</td></tr>
+    <tr><td>TVA</td><td>0,00 €</td></tr>
+    <tr class="net"><td>Net à payer</td><td>450,00 €</td></tr>
+  </table>
+  <div class="tva">TVA non applicable, art. 293 B du CGI</div>
+
+  <div class="conditions">
+    <h3>Conditions de paiement</h3>
+    Paiement par virement à réception de facture, au plus tard à la date d'échéance indiquée ci-dessus.<br>
+    IBAN : <span class="ph">FR76 0000 0000 0000 0000 0000 000</span>, BIC : <span class="ph">XXXXXXXX</span><br>
+    Pas d'escompte pour paiement anticipé.<br>
+    En cas de retard de paiement, des pénalités sont exigibles au taux de trois fois le taux d'intérêt légal,
+    ainsi qu'une indemnité forfaitaire pour frais de recouvrement de 40 € (art. L441-10 du Code de commerce),
+    applicable aux clients professionnels.
+  </div>
+
+  <footer>
+    PL AUTOMATISATION, Pascal Le Boniec, Entrepreneur individuel (micro-entreprise)<br>
+    13 chemin du Clos des Serres, 84510 Caumont-sur-Durance<br>
+    SIREN 132 511 387, SIRET 132 511 387 00012, Code APE 6202A
+  </footer>
+</div>
+</body>
+</html>
