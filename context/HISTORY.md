@@ -7,13 +7,14 @@ Journal des sessions. Mis à jour automatiquement par Claude via `/update`.
 ## 2026-11-29 au 2026-12-09
 
 ### Première mission facturée, candidature Hubcycle, portfolio Malt
-- **Première mission réelle pour PL AUTOMATISATION**, sur l'activité bricolage et hors Malt : 3 jours de sous-traitance pour MSN (26, 27 et 30/11, chantiers Fermaud et Alstom), 450 € HT. Facture 2026-001 en brouillon, coordonnées du client et IBAN à compléter
+- **Première mission réelle pour PL AUTOMATISATION**, sur l'activité bricolage et hors Malt : 3 jours de sous-traitance pour MSM (26, 27 et 30/11, chantiers Fermaud et Alstom), 450 € HT. Facture 2026-001 en brouillon, coordonnées du client et IBAN à compléter
 - Modèle de contrat de sous-traitance créé pour les petits travaux (travaux réglementés et de structure exclus). Point de vigilance : rester sur de l'aide ou de l'assistance sur les chantiers, pas sur de la réalisation de structure
 - Candidature spontanée **Hubcycle** (Avignon) rédigée le 02/12 et envoyée, angle terrain + automatisation (agroalimentaire, déchets, no-code)
 - **Profil Malt publié et partagé**, avec un schéma "Jarvis" créé pour le portfolio (08/12)
 - Rappels : ACRE à demander avant le 02/01/2027, retraits Binance avant le 31/12
-- **Debrief terrain MSN (09/12)**, en repartant de zéro sans le plan de juin. MSN monte en sous-traitance pour Provost (plusieurs commerciaux), reçoit les dossiers par mail (plans, jours, budget qui fixe la taille de l'équipe), les met dans son agenda, échange avec ses équipes sur WhatsApp. Idées retenues : fiche résumé automatique par chantier (budget, location, trajet et frais de déplacement) et mail de demande de location au loueur habituel (chariot élévateur, nacelle, livrés sur chantier), validé d'un clic par MSN en V1. Piste d'un bot WhatsApp (API officielle, numéro dédié). Page Notion "MSN, debrief et projet d'automatisation", questions à lui poser en attente
-- Outil choisi pour MSN : **n8n**, Pascal se forme dessus, Make en plan B
+- **Debrief terrain MSM (09/12)**, en repartant de zéro sans le plan de juin. MSM monte en sous-traitance pour Provost (plusieurs commerciaux), reçoit les dossiers par mail (plans, jours, budget qui fixe la taille de l'équipe), les met dans son agenda, échange avec ses équipes sur WhatsApp. Idées retenues : fiche résumé automatique par chantier (budget, location, trajet et frais de déplacement) et mail de demande de location au loueur habituel (chariot élévateur, nacelle, livrés sur chantier), validé d'un clic par MSM en V1. Piste d'un bot WhatsApp (API officielle, numéro dédié). Page Notion "MSM, debrief et projet d'automatisation", questions à lui poser en attente
+- Outil choisi pour MSM : **n8n**, Pascal se forme dessus, Make en plan B
+- **Le client s'appelle MSM, pas MSN** (nom corrigé partout). Coordonnées récupérées sur la facture d'un autre sous-traitant. Tarif journalier passé de 150 à **160 €**, facture 2026-001 refaite à 480 € HT (IBAN à compléter). Journées Notion rattachées au client MSM, chantier dans le champ Lieu. Repère tarifaire : l'autre sous-traitant facture 250 €/jour plus ses frais
 - Modèle Notion "Questionnaire debrief client" créé pour les futurs clients, compatible avec /audit
 
 ## 2026-11-29
