@@ -17,7 +17,7 @@ Fichier de contexte personnel de Pascal. Mis à jour au fil des sessions.
 ## Compétences
 
 - **Maîtrisées :** Notion, Airtable, Make
-- **En cours d'acquisition :** IA, Claude Code, automatisation avancée
+- **En cours d'acquisition :** IA, Claude Code, automatisation avancée, n8n (en formation, premier projet test : automatisation MSN)
 
 ---
 

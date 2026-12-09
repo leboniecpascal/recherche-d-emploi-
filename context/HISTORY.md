@@ -12,6 +12,9 @@ Journal des sessions. Mis à jour automatiquement par Claude via `/update`.
 - Candidature spontanée **Hubcycle** (Avignon) rédigée le 02/12 et envoyée, angle terrain + automatisation (agroalimentaire, déchets, no-code)
 - **Profil Malt publié et partagé**, avec un schéma "Jarvis" créé pour le portfolio (08/12)
 - Rappels : ACRE à demander avant le 02/01/2027, retraits Binance avant le 31/12
+- **Debrief terrain MSN (09/12)**, en repartant de zéro sans le plan de juin. MSN monte en sous-traitance pour Provost (plusieurs commerciaux), reçoit les dossiers par mail (plans, jours, budget qui fixe la taille de l'équipe), les met dans son agenda, échange avec ses équipes sur WhatsApp. Idées retenues : fiche résumé automatique par chantier (budget, location, trajet et frais de déplacement) et mail de demande de location au loueur habituel (chariot élévateur, nacelle, livrés sur chantier), validé d'un clic par MSN en V1. Piste d'un bot WhatsApp (API officielle, numéro dédié). Page Notion "MSN, debrief et projet d'automatisation", questions à lui poser en attente
+- Outil choisi pour MSN : **n8n**, Pascal se forme dessus, Make en plan B
+- Modèle Notion "Questionnaire debrief client" créé pour les futurs clients, compatible avec /audit
 
 ## 2026-11-29
 
