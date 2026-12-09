@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Jarvis, schéma portfolio</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1600px; height: 900px; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color: #1d2b36;
+         background: linear-gradient(160deg, #ffffff 0%, #f5effb 55%, #fde3cc 100%); position: relative; overflow: hidden; }
+  header { padding: 56px 80px 0; }
+  .kicker { font-size: 18px; letter-spacing: 3px; text-transform: uppercase; color: #f07c1e; font-weight: 600; }
+  h1 { font-size: 50px; color: #5b2a86; margin-top: 8px; font-weight: 700; }
+  .sub { font-size: 22px; color: #4a6472; margin-top: 10px; }
+
+  .flow { position: absolute; top: 260px; left: 80px; right: 80px; height: 520px;
+          display: grid; grid-template-columns: 360px 1fr 420px 1fr 440px; align-items: center; }
+  .col-title { font-size: 15px; letter-spacing: 2.5px; text-transform: uppercase; color: #4a6472; font-weight: 700; margin-bottom: 14px; }
+  .card { background: #fff; border-radius: 14px; padding: 15px 20px; margin-bottom: 12px;
+          box-shadow: 0 4px 14px rgba(91,42,134,.12); display: flex; align-items: center; gap: 14px; font-size: 20px; font-weight: 600; }
+  .card .ic { font-size: 26px; width: 34px; text-align: center; }
+  .card small { display: block; font-weight: 400; font-size: 15px; color: #4a6472; margin-top: 2px; }
+  .out .card { border-left: 5px solid #f07c1e; }
+
+  .arrow { height: 4px; background: #f07c1e; position: relative; margin: 0 22px; border-radius: 2px; opacity: .85; }
+  .arrow::after { content: ""; position: absolute; right: -4px; top: -9px; border-left: 18px solid #f07c1e;
+                  border-top: 11px solid transparent; border-bottom: 11px solid transparent; }
+
+  .core { background: linear-gradient(145deg, #6a2fa0 0%, #4a1f73 100%); color: #fff; border-radius: 26px; border-bottom: 6px solid #f07c1e; padding: 40px 34px; text-align: center;
+          box-shadow: 0 14px 40px rgba(91,42,134,.35); }
+  .core .logo { font-size: 58px; }
+  .core h2 { font-size: 44px; margin-top: 6px; letter-spacing: 1px; }
+  .core p { font-size: 19px; margin-top: 10px; opacity: .92; line-height: 1.4; }
+  .core .tags { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .core .tags span { background: rgba(240,124,30,.22); border: 1px solid rgba(240,124,30,.7);
+                     border-radius: 20px; padding: 6px 13px; font-size: 15px; }
+
+  footer { position: absolute; bottom: 34px; left: 80px; right: 80px; display: flex; justify-content: space-between;
+           font-size: 18px; color: #5b2a86; }
+  footer b { letter-spacing: 1px; }
+</style>
+</head>
+<body>
+  <header>
+    <div class="kicker">Réalisation · Assistant IA sur mesure</div>
+    <h1>Jarvis : mes outils du quotidien, pilotés par l'IA</h1>
+    <div class="sub">Un assistant qui lit mes outils, comprend mon contexte et produit le travail répétitif à ma place.</div>
+  </header>
+
+  <div class="flow">
+    <div>
+      <div class="col-title">Mes outils</div>
+      <div class="card"><span class="ic">🧠</span><div>Mon contexte<small>profil, objectifs, projets, historique</small></div></div>
+      <div class="card"><span class="ic">✉️</span>Gmail</div>
+      <div class="card"><span class="ic">📅</span>Google Agenda</div>
+      <div class="card"><span class="ic">🗂️</span>Notion</div>
+      <div class="card"><span class="ic">💬</span>WhatsApp</div>
+      <div class="card"><span class="ic">🌐</span>Veille web</div>
+    </div>
+
+    <div class="arrow"></div>
+
+    <div class="core">
+      <div class="logo">⚡</div>
+      <h2>JARVIS</h2>
+      <p>Comprend mon activité,<br>mes priorités et mes clients</p>
+      <div class="tags"><span>Claude Code</span><span>IA</span><span>Connecteurs</span><span>Notion</span></div>
+    </div>
+
+    <div class="arrow"></div>
+
+    <div class="out">
+      <div class="col-title">Ce qu'il produit</div>
+      <div class="card"><span class="ic">📥</span><div>Mails triés par catégorie<small>clients, administratif, prospects, à ignorer</small></div></div>
+      <div class="card"><span class="ic">🧾</span><div>Factures en une phrase<small>numérotées, conformes, archivées</small></div></div>
+      <div class="card"><span class="ic">📊</span><div>Suivi clients et journées<small>base Notion reliée et à jour</small></div></div>
+      <div class="card"><span class="ic">☀️</span><div>Veille du matin ciblée<small>uniquement ce qui me concerne</small></div></div>
+      <div class="card"><span class="ic">⏰</span><div>Rappels d'échéances<small>administratif, rendez-vous</small></div></div>
+    </div>
+  </div>
+
+  <footer>
+    <span><b>PL AUTOMATISATION</b> · Pascal Le Boniec</span>
+    <span>No-code · Automatisation · IA</span>
+  </footer>
+</body>
+</html>

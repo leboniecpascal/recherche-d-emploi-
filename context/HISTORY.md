@@ -4,6 +4,15 @@ Journal des sessions. Mis à jour automatiquement par Claude via `/update`.
 
 ---
 
+## 2026-11-29 au 2026-12-09
+
+### Première mission facturée, candidature Hubcycle, portfolio Malt
+- **Première mission réelle pour PL AUTOMATISATION**, sur l'activité bricolage et hors Malt : 3 jours de sous-traitance pour MSN (26, 27 et 30/11, chantiers Fermaud et Alstom), 450 € HT. Facture 2026-001 en brouillon, coordonnées du client et IBAN à compléter
+- Modèle de contrat de sous-traitance créé pour les petits travaux (travaux réglementés et de structure exclus). Point de vigilance : rester sur de l'aide ou de l'assistance sur les chantiers, pas sur de la réalisation de structure
+- Candidature spontanée **Hubcycle** (Avignon) rédigée le 02/12 et envoyée, angle terrain + automatisation (agroalimentaire, déchets, no-code)
+- **Profil Malt publié et partagé**, avec un schéma "Jarvis" créé pour le portfolio (08/12)
+- Rappels : ACRE à demander avant le 02/01/2027, retraits Binance avant le 31/12
+
 ## 2026-11-29
 
 ### Micro-entreprise immatriculée, modèle de facture, sortie de Binance
